@@ -102,19 +102,15 @@ The following features are currently implemented and working with the 4.3 client
 
 <img width="1051" height="490" alt="Interface" src="https://github.com/user-attachments/assets/b1c08a0c-1457-4762-875f-64c8830db6c8" />
 
-### Fake Rooms
-
-<img width="1114" height="1030" alt="Fake Rooms" src="https://github.com/user-attachments/assets/8deb835e-5400-4fcb-ad52-01609cd8cb49" />
-
 <img width="428" height="625" alt="Interface" src="https://github.com/user-attachments/assets/b4b85237-d164-4177-ab88-0099662b20a5" />
 
 <img width="1280" height="720" alt="Gameplay" src="https://github.com/user-attachments/assets/4863f231-629a-484e-9c3a-c52f959fcb50" />
 
-## Video Showcase
+<img width="1280" height="720" alt="Capsule" src="https://github.com/user-attachments/assets/00006ee5-e02a-4e41-819f-d734885d179b" />
 
-### In-Game Shop
+### Fake Rooms
 
-[Watch the Shop Showcase](https://github.com/user-attachments/assets/0d8a812d-71f7-4934-991a-c4189c2f5179)
+<img width="1114" height="1030" alt="Fake Rooms" src="https://github.com/user-attachments/assets/8deb835e-5400-4fcb-ad52-01609cd8cb49" />
 
 ## Disclaimer
 
