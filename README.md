@@ -108,6 +108,9 @@ The following features are currently implemented and working with the 4.3 client
 
 <img width="1280" height="720" alt="Capsule" src="https://github.com/user-attachments/assets/00006ee5-e02a-4e41-819f-d734885d179b" />
 
+<img width="1280" height="720" alt="1206(2)" src="https://github.com/user-attachments/assets/23586712-19c9-4259-b993-0e86c2679165" />
+
+
 ### Fake Rooms
 
 <img width="1114" height="1030" alt="Fake Rooms" src="https://github.com/user-attachments/assets/8deb835e-5400-4fcb-ad52-01609cd8cb49" />
